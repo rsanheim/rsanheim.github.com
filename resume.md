@@ -22,7 +22,7 @@ Staff engineer for a practice management app for architecture and engineering fi
 
 - Improved developer experience during a time of rapid growth. Reduced local setup time from multiple days to 1–3 hours via automation and scripting.
 - Overhauled the build pipeline, reducing CI time from 25+ minutes to 5 minutes through parallel testing and a move to a more capable platform.
-- Built a new domain layer and schema for timesheet entries. Reduced P90 response times for several key reports while simplifying reporting. 
+- Built a new domain layer and schema for timesheet entries. Reduced P90 response times for several key reports while simplifying reporting.
 - Integrated Datadog for APM, alerts, and centralized logging.
 - Upgraded the core monolith to Rails 7 and Ruby 3.2 with YJIT using a dual-boot approach.
 - Automated PostgreSQL upgrade process, moving from version 10 to 14.
@@ -106,7 +106,3 @@ Rob has presented at many conferences, including RubyConf, RubyKaigi, and RailsC
 #### Education
 
 UW–Whitewater — B.S., Management Computer Systems, 2001
-
-#### Contact
-
-email: [rsanheim@gmail.com](mailto:rsanheim@gmail.com) &middot; web: [rsanheim.com](https://rsanheim.com) &middot; GitHub: [@rsanheim](https://github.com/rsanheim)

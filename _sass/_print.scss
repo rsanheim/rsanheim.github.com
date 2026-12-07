@@ -4,7 +4,7 @@
 
 @page {
   size: letter;
-  margin: 0.66in;
+  margin: 0.75in;
 }
 
 @media print {
@@ -35,6 +35,9 @@
     ul {
       break-inside: avoid;
     }
+    p:has(+ ul) {
+      break-after: avoid;
+    }
     h1 { font-size: 18px; }
     h1.resume-name { font-size: 22px; margin: 0; }
     .resume-contact { font-size: 11px; color: #444; }
@@ -57,11 +60,6 @@
       margin-top: 0;
       margin-bottom: 0;
       padding: 0;
-    }
-
-    .print-header {
-      float: right;
-      font-size: 50%;
     }
 
     header.masthead {
